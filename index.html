@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRU BusTracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🚌 BusTracker</div>
+        <span class="status">● System Online</span>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h1>Smart Travel. Live Tracking.</h1>
+            <p>Track your campus bus and check its estimated arrival time.</p>
+        </section>
+
+        <section class="dashboard">
+
+            <div class="bus-card">
+                <h2>Bus Information</h2>
+
+                <div class="bus-icon">🚌</div>
+
+                <h3>Bus Number: TS 09 AB 1234</h3>
+                <p>Route: Hanamkonda → SR University</p>
+                <p>Driver: Ramesh Kumar</p>
+
+                <div class="arrival">
+                    <span>Estimated Arrival</span>
+                    <h1 id="eta">15 Minutes</h1>
+                </div>
+
+                <button id="trackBtn" onclick="toggleTracking()">
+                    Start Tracking
+                </button>
+            </div>
+
+            <div class="location-card">
+                <h2>Live Bus Location</h2>
+
+                <div class="map">
+                    <div class="route"></div>
+                    <div class="stop stop1">📍 Hanamkonda</div>
+                    <div class="stop stop2">📍 Kazipet</div>
+                    <div class="stop stop3">🏫 SR University</div>
+
+                    <div class="bus-marker" id="bus">
+                        🚌
+                    </div>
+                </div>
+
+                <p id="location">Bus is currently at Hanamkonda</p>
+                <p class="note">* Demo tracking – simulated location</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BusTracker | Smart Campus Transport</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
